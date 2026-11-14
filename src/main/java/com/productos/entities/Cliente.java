@@ -41,6 +41,14 @@ public class Cliente {
     private Usuario usuario;
 
     // Relación 1 a 1..* (Un cliente registra muchas facturas 
-    @OneToMany(mappedBy = "cliente", cascade = CascadeType.ALL)
+    @OneToMany(mappedBy = "cliente", fetch = FetchType.LAZY)
     private List<Factura> facturas;
+
+     @ManyToMany
+    @JoinTable(
+        name="tb_cliente_producto",
+        joinColumns = @JoinColumn(name="cliente_id"),
+        inverseJoinColumns = @JoinColumn(name="porducto_id")
+    )
+    private List<Producto> productoIntereses;
 }

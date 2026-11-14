@@ -4,12 +4,15 @@
     <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
     <class>com.productos.entities.Producto</class>
     <class>com.productos.entities.Cliente</class>
+    <class>com.productos.entities.DetalleFactura</class>
+    <class>com.productos.entities.Usuario</class>
+    <class>com.productos.entities.Factura</class>
     <properties>
       <property name="jakarta.persistence.jdbc.url" value="jdbc:postgresql://localhost:5432/bd_tecnomega"/>
       <property name="jakarta.persistence.jdbc.user" value="postgres"/>
       <property name="jakarta.persistence.jdbc.driver" value="org.postgresql.Driver"/>
       <property name="jakarta.persistence.jdbc.password" value="1234"/>
-      <property name="jakarta.persistence.schema-generation.database.action" value="create"/>
+      <property name="jakarta.persistence.schema-generation.database.action" value="update"/>
     </properties>
   </persistence-unit>
 </persistence>
