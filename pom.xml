@@ -58,6 +58,11 @@
             <artifactId>expressly</artifactId>
             <version>5.0.0</version>
         </dependency>
+        <dependency>
+            <groupId>org.netbeans.external</groupId>
+            <artifactId>AbsoluteLayout</artifactId>
+            <version>RELEASE290</version>
+        </dependency>
     </dependencies>
 
     <!-- Repositorio necesario para descargar hikari-cp -->
@@ -78,7 +83,6 @@
                         <path>
                             <groupId>org.projectlombok</groupId>
                             <artifactId>lombok</artifactId>
-                            <!-- PON AQUÍ LA MISMA VERSIÓN DE LOMBOK QUE TIENES EN <dependencies> -->
                             <version>1.18.46</version>
                         </path>
                     </annotationProcessorPaths>

@@ -1,8 +1,8 @@
 // Clase AuditoriaListener.java (Buena Práctica II: Clase separada para interceptar estados)
-package com.productos.entities;
-import jakarta.persistence.*;
+//package com.productos.entities;
+//import jakarta.persistence.*;
 
-public class AuditoriaListener {
+/*public class AuditoriaListener {
     @PrePersist
     public void antesDeGuardar(Object entidad) {
         System.out.println("[AUDITORÍA - PrePersist] Por guardar: " + entidad.getClass().getSimpleName());
@@ -16,4 +16,4 @@ public class AuditoriaListener {
         System.out.println("[AUDITORÍA - PreUpdate] Actualizando: " + entidad.getClass().getSimpleName());
     }
     
-}
+}*/

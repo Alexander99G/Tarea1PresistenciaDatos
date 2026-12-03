@@ -44,11 +44,11 @@ public class Cliente {
     @OneToMany(mappedBy = "cliente", fetch = FetchType.LAZY)
     private List<Factura> facturas;
 
-     @ManyToMany
+    @ManyToMany
     @JoinTable(
         name="tb_cliente_producto",
         joinColumns = @JoinColumn(name="cliente_id"),
-        inverseJoinColumns = @JoinColumn(name="porducto_id")
+        inverseJoinColumns = @JoinColumn(name="producto_id")
     )
-    private List<Producto> productoIntereses;
+    private List<Producto> productoInteres;
 }

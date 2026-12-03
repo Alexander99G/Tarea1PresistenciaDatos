@@ -31,7 +31,7 @@ public class Producto {
     @Column(name = "pr_precio")
     private Double precio;
    
-    @ManyToMany(mappedBy = "productoIntereses")
+    @ManyToMany(mappedBy = "productoInteres")
     private List<Cliente> clientes;
 
     public Producto(String nombre, Integer cantidad, Double precio){
